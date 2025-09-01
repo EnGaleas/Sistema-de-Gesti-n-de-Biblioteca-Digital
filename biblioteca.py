@@ -1,5 +1,5 @@
 # Sistema de Gestión de Biblioteca Digital
-# Autor: Ermiia Galeas
+# Autor: Erminia Galeas
 # Explicación: Este sistema permite registrar libros, usuarios y gestionar préstamos.
 
 class Libro:
